@@ -1,9 +1,9 @@
-# Personal Website
+# Personal Website (OLD)
 ![alt text](https://img.shields.io/badge/Javascript_(ES6)-WebGL2-blue) ![alt text](https://img.shields.io/badge/HTML5-CSS3-green)
 
-Welcome to my [personal portfolio website](https://luckeyduckey.github.io/)! This project showcases my work as an aspiring software developer and features a unique blend of modern web design and retro-inspired 3D graphics. Below, you'll find details about the development process, key features, and how to explore the site.
+Welcome to my [personal portfolio website](https://luckeyduckey_old.github.io/)! This project showcases my work as an aspiring software developer and features a unique blend of modern web design and retro-inspired 3D graphics. Below, you'll find details about the development process, key features, and how to explore the site.
 
-![alt text](https://github.com/LuckeyDuckey/luckeyduckey.github.io/blob/3210e3ea6967ea8fd43830022a8250f52bf9033f/Images/Banner.png)
+![alt text](https://github.com/LuckeyDuckey/luckeyduckey_old.github.io/blob/3210e3ea6967ea8fd43830022a8250f52bf9033f/Images/Banner.png)
 
 ## 🔥 Features
 - **Dual Interface Design**:
@@ -27,11 +27,11 @@ To explore the project locally or contribute:
 
 1. **Clone the repository**:
 ```bash
-git clone https://github.com/LuckeyDuckey/luckeyduckey.github.io.git
+git clone https://github.com/LuckeyDuckey/luckeyduckey_old.github.io.git
 ```
 2. Navigate to the **project directory**:
 ```bash
-cd luckeyduckey.github.io
+cd luckeyduckey_old.github.io
 ```
 3. **Open the index.html file** in your browser to explore the website locally.
 
